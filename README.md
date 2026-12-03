@@ -8,7 +8,7 @@
 
 - `robot_reads_digits.ipynb` — код і результати.
 - `theses.md` — тези доповіді.
-- `presentation.pdf` — презентація.
+- `presentation.md` — презентація.
 
 ## Запуск
 
